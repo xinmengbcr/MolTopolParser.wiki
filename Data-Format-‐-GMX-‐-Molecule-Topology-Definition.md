@@ -1,5 +1,4 @@
 - [ Source Link ] https://manual.gromacs.org/current/reference-manual/file-formats.html#top
-- [ Deploy software version ] Gromacs 2024.2
 
 
 ```text 
